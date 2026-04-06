@@ -122,7 +122,7 @@
 | 姓名 | 學號 | 角色 | 負責項目 |
 |------|------|------|----------|
 | 陳柏仲 | R14521811 | Spatial Architect + AI UX | Kriging / RF 內插、Zonal Stats、Folium 儀表板 |
-| 組員 B | (待填) | Data Captain | API 串接、資料清洗、DEM 前處理、避難所圖資整理、Gemini 整合 |
+| 呂昭永 | B12208005 | Data Captain | API 串接、資料清洗、DEM 前處理、避難所圖資整理、Gemini 整合 |
 
 ## 資料來源
 
